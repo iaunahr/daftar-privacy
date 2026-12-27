@@ -15,7 +15,7 @@ ul{padding-inline-start:1.2rem}li{margin:.4rem 0}nav{font-size:.95rem}
 <main>
 <nav><a href="../fa/" lang="fa">نسخه فارسی</a></nav>
 <h1>Daftar AI Privacy Policy</h1>
-<p class="muted">Last updated: 15 December 2026</p>
+<p class="muted">Last updated: 27 December 2026</p>
 <p>Daftar AI turns the audio and chat of an online class into study notes. To do that we handle data that is partly yours and partly about your teacher and classmates. This page explains what data we collect, what we do with it, who can access it and what choices you have. It covers the browser extension, the user panel and the Daftar AI website, and by using Daftar AI you accept it. The Persian version (https://iaunahr.github.io/daftar-privacy/fa/) has the same content.</p>
 <section>
 <h2>Summary</h2>
@@ -23,8 +23,9 @@ ul{padding-inline-start:1.2rem}li{margin:.4rem 0}nav{font-size:.95rem}
 <li>Recording starts only when you press the Record button yourself. Nothing is selected until you choose audio, chat or both, and the microphone is off by default.</li>
 <li>Before you sign in to the extension, you see an explanation of the data it handles. You cannot sign in or record until you agree.</li>
 <li>While recording, a REC badge shows on the Daftar AI icon, even if you close the extension popup.</li>
-<li>Class audio and text are sent to Liara's AI service to create notes and may be processed outside Iran.</li>
+<li>Class audio is turned into text on Daftar AI's own server and is not sent to any AI company. The transcript and chat are sent to Liara's AI service to create notes and may be processed outside Iran.</li>
 <li>The audio file is deleted at most 24 hours after the notes are ready. Notes, questions and chat messages stay in your account until you delete them.</li>
+<li>If you record for a group, the members of that group see the notes and questions. If you do not choose a group, the class stays private.</li>
 <li>We do not sell or rent your data, and we do not use it for advertising.</li>
 </ul>
 </section>
@@ -33,8 +34,10 @@ ul{padding-inline-start:1.2rem}li{margin:.4rem 0}nav{font-size:.95rem}
 <ul>
 <li>Your name, mobile number or email, and which of them is verified.</li>
 <li>Your password and verification codes. Neither is stored in readable form; we keep only a hashed version.</li>
-<li>Sign-in times and validity, your chat filter settings, tags and whether you turned the newsletter on.</li>
+<li>Sign-in times and validity, your chat filter settings, tags, subject colours and whether you turned the newsletter on.</li>
 <li>If you sign up with an invitation link or referral code, we record who invited you.</li>
+<li>The groups you created or joined, your role in each one and when you joined.</li>
+<li>If you use the Daftar AI bot in Telegram or Bale: the mobile number and name you send to the bot, your account ID in that messenger, the ID of your private chat with the bot, and whether &quot;My notices&quot; is on. If you connect it from the web panel, we get no number from the messenger; we make a one-time code that is stored only in hashed form and is valid for 5 minutes. Disconnecting deletes these IDs. If a chat is linked to a group, that chat's ID and name are stored too.</li>
 </ul>
 </section>
 <section>
@@ -62,7 +65,7 @@ ul{padding-inline-start:1.2rem}li{margin:.4rem 0}nav{font-size:.95rem}
 <h2>Purchases and credit</h2>
 <ul>
 <li>The package you bought, the amount, time, status and payment tracking code.</li>
-<li>The history of credit received, used, expired and refunded, including gift codes you redeemed.</li>
+<li>The history of credit received, used, expired and refunded, including gift codes you redeemed, and credit you gave to groups or used from a group.</li>
 <li>You enter your bank card details on the payment gateway page; they never reach Daftar AI.</li>
 </ul>
 </section>
@@ -105,7 +108,7 @@ ul{padding-inline-start:1.2rem}li{margin:.4rem 0}nav{font-size:.95rem}
 <li>scripting: after you start a recording, adds a small capsule to that page with the recording time, remaining credit and pause and stop buttons; when you record chat, it also adds the chat selection and reading tool.</li>
 <li>tabCapture: after you choose audio and press Record, records the tab's audio.</li>
 <li>offscreen: keeps recording after the extension popup closes.</li>
-<li>storage and notifications: keep settings and recording status, and tell you when recording stops, an error happens or notes are ready.</li>
+<li>storage and notifications: keep settings and recording status, and tell you when recording starts or stops, an error happens or notes are ready.</li>
 <li>Connection to app.trydaftar.ir: to sign in, upload data and receive results.</li>
 </ul>
 </section>
@@ -123,11 +126,11 @@ ul{padding-inline-start:1.2rem}li{margin:.4rem 0}nav{font-size:.95rem}
 </section>
 <section>
 <h2>AI processing</h2>
-<p>Daftar AI uses Liara's AI service (ai.liara.ir) for speech-to-text, writing notes and finding questions.</p>
+<p>Daftar AI turns audio into text on its own server, with the open-source TinyASR model. It uses Liara's AI service (ai.liara.ir) for writing notes and finding questions.</p>
 <ul>
-<li>What is sent: class audio or your audio file, the speech transcript, text you enter, titles and chat messages. For live question review, sender names and your filter phrases are also sent. For combined notes, the content of the selected notes is sent.</li>
-<li>When it is sent: if you record chat, new messages are reviewed during the class, usually every 45 seconds. Audio is processed after recording ends.</li>
-<li>Which models: Liara offers models from many companies, from OpenAI to Alibaba. Daftar AI currently uses only Whisper (OpenAI) for speech-to-text and DeepSeek for writing notes and reviewing questions. If, depending on the provider's status, speed or answer quality, we switch to a model that sends data to a new company, we update this page first and ask for your consent again in the extension.</li>
+<li>What is sent: the speech transcript, text you enter, titles and chat messages. For live question review, sender names and your filter phrases are also sent. For combined notes, the content of the selected notes is sent. Class audio and your audio files are not sent to Liara or any other AI company.</li>
+<li>When it is sent: if you record chat, new messages are reviewed during the class, usually every 45 seconds. After recording ends, audio is turned into text on Daftar AI's server, and then the text is sent.</li>
+<li>Which models: Liara offers models from many companies, from OpenAI to Alibaba. Daftar AI currently uses only DeepSeek, for writing notes and reviewing questions. If, depending on the provider's status, speed or answer quality, we switch to a model that sends data to a new company, we update this page first and ask for your consent again in the extension.</li>
 <li>Who processes it: after Daftar AI, data goes to Liara and then to the infrastructure that runs these models, which may be outside Iran. The documents we reviewed do not name every company Liara uses to run the models.</li>
 <li>Retention at Liara: Liara's FAQ says it does not store model inputs and outputs, but another of its guides describes keeping request logs depending on the plan. So we cannot promise on behalf of Liara or the companies after it that no data is stored.</li>
 <li>Their rules: the terms and policies of Liara and the model providers also apply to their processing. Read the links below before using the service. This does not remove Daftar AI's responsibility for its own work and for choosing these companies.</li>
@@ -135,7 +138,6 @@ ul{padding-inline-start:1.2rem}li{margin:.4rem 0}nav{font-size:.95rem}
 <ul>
 <li><a href="https://liara.ir/terms/">Liara terms of use</a></li>
 <li><a href="https://liara.ir/privacy-policy/">Liara privacy policy</a></li>
-<li><a href="https://openai.com/policies/">OpenAI policies</a></li>
 <li><a href="https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html">DeepSeek privacy policy</a></li>
 </ul>
 </section>
@@ -146,6 +148,7 @@ ul{padding-inline-start:1.2rem}li{margin:.4rem 0}nav{font-size:.95rem}
 <li>IranPayamak: your mobile number and the SMS text, such as a verification code, an essential notice or a newsletter you turned on.</li>
 <li>Email service (Daftar AI's own mail server at Mihan Web Host): your email address and the message text, such as a verification code, an essential notice or a newsletter you turned on.</li>
 <li><a href="https://jibimo.com">Jibimo</a>: the amount, the transaction ID, and your mobile number if you added one. You enter your card number directly on the Shaparak gateway.</li>
+<li>Telegram and Bale, only if you use the Daftar AI bot or your group's owner has linked a chat to the group: the bot's replies to you and, only if you turned on &quot;My notices&quot; yourself in the bot or the web panel, the full title and text of your notices in your private chat with the bot: a note that is ready or failed with the class title (private classes too), the start of a recording in your groups with the recorder's name, group, credit and account news, and Daftar AI announcements. The text of private notes is not sent. In a chat linked to a group: links to the notes, class titles, notices that a recording started or dropped with the recorder's name, and low group credit. Everyone in that chat sees these messages. Only the group's members can open a note's link, after signing in, unless the group's owner has opened the links of that chat; then anyone who gets a link can read that note without signing in. An open link stops working when the owner closes the links or hands the group over, the chat is unlinked, sending notes is off, or the note or group is deleted.</li>
 <li>Your browser's push service (Google for Chrome, Mozilla for Firefox, Microsoft for Edge, Apple for Safari), only if you turned on browser notifications in the web panel: the notice title and text, encrypted so the service itself cannot read them, and the time it was sent.</li>
 <li>Hosting company (Mihan Web Host): Daftar AI's server and database run on its infrastructure.</li>
 <li>GitHub (GitHub Pages): this privacy policy is published on GitHub so it can be opened from anywhere. When you open it, GitHub may log your IP address and the visit time. No account or class data is sent to GitHub.</li>
@@ -154,7 +157,7 @@ ul{padding-inline-start:1.2rem}li{margin:.4rem 0}nav{font-size:.95rem}
 </section>
 <section>
 <h2>Public note links</h2>
-<p>Notes and meeting minutes are private unless you create a public link for them.</p>
+<p>Notes and meeting minutes are private unless you create a public link for them, or record the class for a group: the group's members see the note and, if a chat is linked to the group, a link to the note is also sent to that chat.</p>
 <ul>
 <li>Anyone with the link can see the note's title and text, your name and the number of views.</li>
 <li>So each visitor is counted only once, the link page stores a cookie with no personal data in the visitor's browser for 30 days. Their light or dark theme choice also stays only in their own browser.</li>
@@ -164,22 +167,48 @@ ul{padding-inline-start:1.2rem}li{margin:.4rem 0}nav{font-size:.95rem}
 </ul>
 </section>
 <section>
+<h2>Class groups</h2>
+<p>A group lets you share notes and credit with your classmates. A class goes to a group only if you chose that group for it when recording or uploading:</p>
+<ul>
+<li>All members of the group see the titles, notes and questions of the group's classes, the name of the person who recorded each one and the class being recorded at that moment, and they can save notes as PDF.</li>
+<li>Members see each other's name and role, but not each other's mobile number or email. The group's credit history also shows who gave or used how much.</li>
+<li>The addresses of classes the group has recorded, without passwords and extra parameters, are kept for its members so that two people do not record the same class at once. The extension compares the address of your open tab with these addresses inside your own browser, and sends no address to the server before a recording starts.</li>
+<li>Anyone with the invitation code or link can join and also see earlier notes. The group's owner and co-admins can change the code, set members' roles or remove someone.</li>
+<li>Only the group's owner can create a public link for a group note. That page shows the name of the person who recorded the class or made the note. The link the bot sends to a linked chat for every finished note is separate: it opens only for the group's members, unless the group's owner, not a co-admin, opens that chat's links to everyone. The page behind an open link does not show that name.</li>
+<li>When you leave a group or are removed, you no longer see its notes, but the classes you recorded for the group stay in it. Copies others have already taken are not deleted either. If the owner or a co-admin removes you, the removal is recorded so that the bot's button does not let you back in. That record is deleted when you return with the new code, or when the group or your account is deleted.</li>
+<li>The group's owner can ask to link a Telegram or Bale chat to the group, and an admin of that chat must confirm it. The admin who confirms becomes a co-admin of the group for as long as the link lasts and they are an admin of that chat. The owner and co-admins can turn sending notes off or remove the link. Any member of that chat can join the group with the bot's button, and leaves the group when they leave the chat.</li>
+<li>The bot processes only commands, buttons, the number you send yourself, the name of a group you create, notices of people joining or leaving and, when a link is confirmed, the list of the chat's admins. That list is not stored. Before each reply, the Telegram bot asks Telegram whether you are a member of the Daftar AI channel; the answer is not stored either. It does not store or examine ordinary chat messages. We only count how many times a day the bot does things in each messenger, such as making a sign-in link or delivering a notice, without any name, number or ID.</li>
+</ul>
+</section>
+<section>
+<h2>Public note archive</h2>
+<p>A group's owner can offer one of the group's combined notes for the archive. Nothing is published automatically:</p>
+<ul>
+<li>The Daftar AI team reads the offered text, and only if it approves are the title, course name and text published for everyone; search engines may list them too. The names of the group's owner and members are not shown on the page.</li>
+<li>The group's owner can take a note out of the archive at any time. The archive copy is separate: deleting the note itself does not delete it, but it goes when the group is fully deleted. We cannot control copies taken by others or by search engines.</li>
+<li>If your name, voice or content appears in the archive without permission, use the report link on that page so we can review and remove it.</li>
+</ul>
+</section>
+<section>
 <h2>Where data is stored and transferred</h2>
 <ul>
 <li>Daftar AI's website and server are hosted in Iran, and account and class data are stored on Daftar AI's server.</li>
 <li>Data we send for AI processing may be processed outside Iran. The laws and level of data protection in those countries may differ from Iran's.</li>
-<li>Liara and the other companies may store or process data in other countries under their own policies.</li>
+<li>Messages sent to Telegram, including personal notices you turned on, are kept outside Iran. Liara and the other companies may store or process data in other countries under their own policies.</li>
 </ul>
 </section>
 <section>
 <h2>How long data is kept</h2>
 <ul>
-<li>Audio file: at most 24 hours after the notes are ready. If processing fails, the file stays while a retry is still possible; once its credit is refunded, it is deleted at most 48 hours after the last failure, or sooner if you delete the class. Until then you can download it from the web panel.</li>
+<li>Audio file: at most 24 hours after the notes are ready. If processing fails, the file stays while a retry is still possible; once its credit is refunded, it is deleted at most 48 hours after the last failure, or sooner if you delete the class. Until then you can download it from the web panel. Audio of an unfinished recording that no notes were made from is deleted from the server at most 24 hours after its last part arrived.</li>
 <li>Speech transcript: deleted once the notes are ready. If processing fails, it is deleted with the audio file, under the same rule.</li>
 <li>Live chat review: the temporary copy of each review result is deleted after about a day. Saved questions stay with the class.</li>
 <li>Notes, questions, chat, entered text and class address: until you delete the class. Combined notes must be deleted separately.</li>
-<li>Web panel notifications: personal notices, such as a failed note with the class title, are deleted after 30 days or when you delete your account. Which notices you read or removed is stored only in that browser.</li>
+<li>Groups: after a group is deleted, its owner can bring it back for 7 days. Then its notes, questions, chat, files and member list are deleted; if a purchase was ever started for the group, its financial records remain without the group's name.</li>
+<li>Bot messages: the text of a message that has not reached Telegram or Bale yet stays in a queue for at most 24 hours. Turning notices off or disconnecting the bot deletes the personal notices still in the queue at once. A message that was sent stays in that chat, and deleting the class or account from Daftar AI does not delete it.</li>
+<li>Web panel and extension notifications: personal notices, such as a note that is ready or failed with the class title, are deleted after 30 days or when you delete your account. Which notices you read or removed is stored only in that browser.</li>
 <li>Account information: until you delete the account. Sign-in codes are valid for a few minutes and are deleted from the database after they expire. Sign-ins also expire after a while.</li>
+<li>Gift record: if you received a signup gift, an invite gift or a gift code and then delete your account or change your number or email, we keep a scrambled code (a keyed hash) made from the old number or email, so the same gift is not given twice. For group gifts, this code is made from the mobile number at the moment the gift is received. The number or email itself is not stored with it. We use it for nothing else and keep it for as long as Daftar AI offers gifts.</li>
 <li>Payment and credit records: as long as needed for accounting, resolving disputes or complying with the law. Technical records of AI usage may also remain, without class text.</li>
 <li>Backups: kept for about two weeks. Data you deleted may remain in a backup during that time. Audio files are not in the database backup.</li>
 <li>Contact form, support messages and server logs: as long as needed to reply, for security or to fix errors. To have your message deleted, email support. Bug reports you sent from the web panel are deleted when you delete your account.</li>
@@ -190,11 +219,11 @@ ul{padding-inline-start:1.2rem}li{margin:.4rem 0}nav{font-size:.95rem}
 <h2>Your choices and deleting data</h2>
 <ul>
 <li>Before recording, choose audio, chat or microphone. Pause or stop recording whenever you want.</li>
-<li>View, edit or delete classes and notes in the Notes section. Deleting a class removes its audio file, text, chat, questions and notes from the server. Backups are separate until their retention period ends.</li>
+<li>View, edit or delete classes and notes in the Notes section. A group class can be deleted only by the person who recorded it or the group's owner. Deleting a class removes its audio file, text, chat, questions and notes from the server. Backups are separate until their retention period ends.</li>
 <li>Change your account details, newsletter, site list and public links whenever you want.</li>
-<li>To delete your account, open «تنظیمات» (Settings) and then «حساب کاربری» (Account) in the Daftar AI web panel and type the confirmation sentence. Your classes, audio files, notes, questions, tags, public links, settings and sign-ins are deleted at once, and you are signed out on every device. Any remaining credit is lost and is not refunded.</li>
+<li>To delete your account, open «تنظیمات» (Settings) and then «حساب کاربری» (Account) in the Daftar AI web panel and type the confirmation sentence. Your classes, audio files, notes, questions, tags, public links, settings and sign-ins are deleted at once, and you are signed out on every device. Any remaining credit is lost and is not refunded. If you own a group that has other members, you must first hand it over or delete it. Classes you recorded for other groups stay in those groups without your name.</li>
 <li>To get a copy of your data or correct information you cannot change yourself, message support@trydaftar.ir from your registered email or number. Before acting on a request, we make sure the account is yours; if someone else asks for your data, it is handled only as the law requires.</li>
-<li>After an account is deleted, the financial records that are required remain without your name, email or mobile number.</li>
+<li>After an account is deleted, the financial records that are required remain without your name, email or mobile number. If you never started a purchase, your credit history is deleted too.</li>
 <li>Deleting data from Daftar AI does not automatically delete copies Liara or other companies may have kept. Their own policies apply to those copies.</li>
 </ul>
 </section>
@@ -218,7 +247,7 @@ ul{padding-inline-start:1.2rem}li{margin:.4rem 0}nav{font-size:.95rem}
 <ul>
 <li>The published extension, the website and the panel talk to Daftar AI's server over encrypted HTTPS connections.</li>
 <li>Daftar AI's server disk at Mihan Web Host is encrypted, and backups are encrypted separately.</li>
-<li>Each user can access only the classes and notes in their own account, except notes published with a public link.</li>
+<li>Each user can access only the classes and notes in their own account, except notes published with a public link, notes whose open link they received from a chat linked to a group, and the classes of groups they belong to.</li>
 <li>Sign-in and sensitive requests are rate-limited, and the admin panel uses two-step verification.</li>
 <li>No system is completely secure. If you find a security problem or think someone has entered your account, tell support@trydaftar.ir right away.</li>
 <li>If we learn that something has happened to the security of your data, we will tell you by email or SMS as soon as possible, explaining what happened and what you can do.</li>
@@ -227,7 +256,7 @@ ul{padding-inline-start:1.2rem}li{margin:.4rem 0}nav{font-size:.95rem}
 <section>
 <h2>Staff access and Chrome Web Store policy</h2>
 <ul>
-<li>The admin panel shows contact details, balance and credit history, usage statistics and processing status, but not audio, chat, note text or class addresses.</li>
+<li>The admin panel shows contact details, messages from the website's contact form, balance and credit history, usage statistics, processing status and the name, owner, member count and credit of groups, but not audio, chat, note text or class addresses, except the text of a note a group's owner sent for the archive.</li>
 <li>Nobody reads your content unless you allowed it for a specific case, a security or abuse investigation requires it, or the law requires it.</li>
 <li>The use of information received from Google APIs will adhere to the Chrome Web Store User Data Policy, including the Limited Use requirements.</li>
 <li>We apply the same limits to all data the extension processes. We use it only to provide and improve the features described here and for the related technical and security work. We do not sell it, use it for advertising or creditworthiness, or share it except as this policy allows.</li>
@@ -236,7 +265,7 @@ ul{padding-inline-start:1.2rem}li{margin:.4rem 0}nav{font-size:.95rem}
 <section>
 <h2>Internet outages</h2>
 <ul>
-<li>If the connection to the server drops, recording stops. Unsent parts stay in the browser until they can be uploaded again.</li>
+<li>While you record, audio is sent to Daftar's server about every 30 seconds. If the connection to the server drops, recording goes on for up to 5 minutes and then stops until you choose to continue it; unsent parts stay in the browser until they can be uploaded again. If your browser or computer closes during a class and does not come back within 30 minutes, the server makes the notes from what it has received.</li>
 <li>Creating notes depends on Liara and foreign AI models. During an international internet outage, war, sanctions or a problem with these services, we may be unable to create notes, and availability is not guaranteed.</li>
 <li>If the AI is unavailable, no live questions are shown: the chat is kept and reviewed again when the AI is back, and notes are not created until then.</li>
 <li>If notes are not created within 24 hours of a failure, the credit used is refunded and that recording is no longer processed.</li>
